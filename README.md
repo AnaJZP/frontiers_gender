@@ -1,6 +1,6 @@
 # Where Women Lead Matters: replication materials
 
-Code and processed data for the article *Where Women Lead Matters: Portfolio Segregation and Gendered Experiences of Corruption in Mexico's State Administrations*, by Ana Lorena Jiménez-Preciado, Humberto Ríos-Bolívar and Nora Gavira Durón, submitted to the Research Topic "Gender and Corruption: Bureaucratic Integrity and Governance in the Global South" (*Frontiers in Political Science*).
+Code and processed data for the article *Where Women Lead Matters: Portfolio Segregation and Gendered Experiences of Corruption in Mexico's State Administrations*, by Ana Lorena Jiménez-Preciado, Humberto Ríos-Bolívar and Nora Gavira-Durón, submitted to the Research Topic "Gender and Corruption: Bureaucratic Integrity and Governance in the Global South" (*Frontiers in Political Science*).
 
 ## Data sources
 
