@@ -21,7 +21,7 @@ The full list of files is in `data/raw/download_list.txt`.
 code/            analysis scripts, run in numerical order from the repository root
 data/raw/        original files (not tracked; see download_list.txt)
 data/processed/  processed datasets and model results used in the article
-output/          Figure 1
+output/          Figures 1 and 2
 ```
 
 ## How to reproduce
@@ -40,6 +40,7 @@ python code/08_sanciones.py          # institution-level sanctions
 python code/09_sanc_fe.py            # sanction models with institution fixed effects (Table 5)
 python code/10_tablas2.py            # main models with controls and robustness (Tables 2-4)
 python code/11_figura1.py            # Figure 1
+python code/12_figura2.py            # Figure 2 (gender gap by share of women heads)
 ```
 
 INEGI's website sometimes blocks scripted downloads. If `00_download_data.py` fails, download the files in `data/raw/download_list.txt` with a browser into `data/raw/` and run the script again: it skips files that already exist and unzips them.
