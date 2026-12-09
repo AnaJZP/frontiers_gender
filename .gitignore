@@ -1,0 +1,5 @@
+data/raw/*
+!data/raw/download_list.txt
+__pycache__/
+*.pyc
+.DS_Store
